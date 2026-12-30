@@ -1,0 +1,3 @@
+curl -X POST http://localhost:4004/odata/v4/ldoshop/Books \
+-H "Content-Type: application/json" \
+-d '{"ID":1, "title":"Clean Code", "stock":5}'
